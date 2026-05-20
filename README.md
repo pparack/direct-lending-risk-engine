@@ -48,7 +48,7 @@ I built an end-to-end credit risk engine for a $30.5B synthetic middle-market Di
 
 ```bash
 # Clone the repository
-git clone https://github.com/[your-username]/direct-lending-risk-engine.git
+git clone https://github.com/[pparack]/direct-lending-risk-engine.git
 cd direct-lending-risk-engine
 
 # Install dependencies
